@@ -61,7 +61,7 @@ ml-chemical-compounds-improved/
 ├── modeling_classification_si_gt8.ipynb
 ├── modeling_feature_importance_ic50.ipynb
 │
-└── reports/
+
     └── report.pdf
 
  Отчёты
